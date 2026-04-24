@@ -1,0 +1,2 @@
+getgenv().name = 'kietdepzaiv3' 
+loadstring(game:HttpGet('https://vss.pandadevelopment.net/virtual/file/ee47edc4579c497d'))()
